@@ -1,0 +1,5 @@
+Stock Portfolio Summary
+------------------------
+AAPL - 2 shares - Price per share: $180
+
+Total Investment: $360
